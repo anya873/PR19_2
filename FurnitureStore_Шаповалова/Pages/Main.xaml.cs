@@ -40,7 +40,7 @@ namespace FurnitureStore_Шаповалова.Pages
             }
             LoadItems();
         }
-
+        д
         public void LoadItems()
         {
             parent.Children.Clear();

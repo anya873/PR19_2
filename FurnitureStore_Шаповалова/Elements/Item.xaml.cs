@@ -27,7 +27,7 @@ namespace FurnitureStore_Шаповалова.Elements
                         + "/Images/Items/placeholder.jpg"));
                 }
                 price.Content = item.price + " р.";
-                name.Content = item.name;
+                name.Content = item.name;ж
             }
         }
 

@@ -10,7 +10,7 @@
         public Item(string name, int price, string src)
         {
             this.name = name;
-            this.price = price;
+            this.price = price;ж
             this.src = src;
         }
 
